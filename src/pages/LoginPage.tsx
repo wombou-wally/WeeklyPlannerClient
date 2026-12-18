@@ -73,6 +73,15 @@ function LoginPage({ onSuccess }: LoginPageProps) {
         >
           Continue with Google
         </button>
+        <button
+          type="button"
+          className="w-full mt-2 bg-white rounded-2xl p-2 border"
+          onClick={() => {
+            window.location.href = "https://localhost:7108/api/auth/github-login";
+          }}
+        >
+          Continue with GitHub
+        </button>
       </div>
     </div>
   );
